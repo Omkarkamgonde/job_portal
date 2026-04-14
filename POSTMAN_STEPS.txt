@@ -1,0 +1,54 @@
+POSTMAN STEP BY STEP
+
+YOUR ERROR MEANS:
+The request body is empty or the wrong body type is selected.
+
+USE THIS EXACT PROCESS
+
+POST CREATE JOB
+1. Open Postman
+2. Method = POST
+3. URL = http://localhost:5000/api/jobs
+4. Click Body
+5. Select raw
+6. Select JSON from dropdown on the right
+7. Paste this:
+
+{
+  "title": "Node.js Developer",
+  "description": "Build backend APIs",
+  "qualifications": "BCA/MCA or experience",
+  "responsibilities": "Develop and maintain APIs",
+  "location": "Pune",
+  "salary": "5 LPA - 8 LPA",
+  "employerId": "EMP001"
+}
+
+8. Click Send
+
+ALTERNATE METHOD
+If raw JSON is difficult, use:
+Body -> x-www-form-urlencoded
+
+Add rows:
+title = Node.js Developer
+description = Build backend APIs
+qualifications = BCA/MCA or experience
+responsibilities = Develop and maintain APIs
+location = Pune
+salary = 5 LPA - 8 LPA
+employerId = EMP001
+
+GET JOBS
+Method = GET
+URL = http://localhost:5000/api/jobs
+
+UPDATE JOB
+Method = PUT
+URL = http://localhost:5000/api/jobs/JOB_ID_HERE
+Body = raw JSON or x-www-form-urlencoded
+Fill all fields again
+
+DELETE JOB
+Method = DELETE
+URL = http://localhost:5000/api/jobs/JOB_ID_HERE
